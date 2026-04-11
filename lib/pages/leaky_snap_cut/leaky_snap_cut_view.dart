@@ -11,8 +11,8 @@ class LeakySnapCutView extends GetView<LeakySnapCutLogic> {
     return Scaffold(
       body: Center(
         child: Obx(
-          () => controller.yzdapvj.value
-              ? const CircularProgressIndicator(color: Colors.blueAccent)
+          () => controller.qkhv.value
+              ? const CircularProgressIndicator(color: Colors.black)
               : buildError(),
         ),
       ),
@@ -26,7 +26,7 @@ class LeakySnapCutView extends GetView<LeakySnapCutLogic> {
         children: [
           IconButton(
             onPressed: () {
-              controller.fsiavp();
+              controller.jqvltrd();
             },
             icon: const Icon(
               Icons.restart_alt,

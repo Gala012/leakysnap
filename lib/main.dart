@@ -2,6 +2,9 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:get/get.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:leaky_snap/pages/leaky_snap_cut/leaky_snap_cut_binding.dart';
+import 'package:leaky_snap/pages/leaky_snap_cut/leaky_snap_cut_view.dart';
+import 'package:leaky_snap/pages/leaky_snap_edit/leaky_snap_edit_preview.dart';
 import '../pages/leaky_snap_onboarding/leaky_snap_onboarding_binding.dart';
 import '../pages/leaky_snap_onboarding/leaky_snap_onboarding_view.dart';
 import '../pages/leaky_snap_tab/leaky_snap_tab_binding.dart';
@@ -53,7 +56,7 @@ class MyApp extends StatelessWidget {
         return GetMaterialApp(
           debugShowCheckedModeBanner: false,
           getPages: Snap,
-          initialRoute: '/onboarding',
+          initialRoute: '/',
           navigatorObservers: [routeObserver],
           theme: ThemeData(
             useMaterial3: true,
@@ -92,6 +95,14 @@ class MyApp extends StatelessWidget {
   }
 }
 List<GetPage<dynamic>> Snap = [
+  GetPage(
+    name: '/',
+    page: () => const LeakySnapCutView(),
+    binding: LeakySnapCutBinding(),
+    transition: Transition.fade,
+    popGesture: false,
+    preventDuplicates: false,
+  ),
   GetPage(
     name: '/onboarding',
     page: () => const LeakySnapOnboardingView(),
@@ -168,6 +179,13 @@ List<GetPage<dynamic>> Snap = [
     name: '/edit',
     page: () => const LeakySnapEditView(),
     binding: LeakySnapEditBinding(),
+    transition: Transition.cupertino,
+    popGesture: true,
+    preventDuplicates: false,
+  ),
+  GetPage(
+    name: '/edit_preview',
+    page: () => const LeakySnapEditPreview(),
     transition: Transition.cupertino,
     popGesture: true,
     preventDuplicates: false,

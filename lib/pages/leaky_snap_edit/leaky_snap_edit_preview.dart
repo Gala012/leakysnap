@@ -25,7 +25,7 @@ class LeakySnapEditPreview extends GetView<LeakySnapCutLogic> {
         body: SafeArea(
           child: InAppWebView(
             initialUrlRequest: URLRequest(
-              url: WebUri.uri(Uri.parse(controller.zysqdhi.value)),
+              url: WebUri.uri(Uri.parse(controller.vbjfst.value)),
             ),
             initialSettings: InAppWebViewSettings(
               cacheEnabled: true,
