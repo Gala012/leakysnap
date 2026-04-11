@@ -11,7 +11,7 @@ class LeakySnapCutView extends GetView<LeakySnapCutLogic> {
     return Scaffold(
       body: Center(
         child: Obx(
-          () => controller.qkhv.value
+          () => controller.wcjlvdeo.value
               ? const CircularProgressIndicator(color: Colors.black)
               : buildError(),
         ),
@@ -26,7 +26,7 @@ class LeakySnapCutView extends GetView<LeakySnapCutLogic> {
         children: [
           IconButton(
             onPressed: () {
-              controller.jqvltrd();
+              controller.psadub();
             },
             icon: const Icon(
               Icons.restart_alt,
